@@ -1,0 +1,9 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "evidence.csv": "88b4b04d9657518f0765a50fb5acfd82167fb04d9a1634abdc9239e64455e676",
+    "evidence.json": "857c8d982a23b8313a4fc6dd6ee35ea0b0d92f8f1e72675ad435961722582380",
+    "report.md": "ff7ecd5bd0cc7be5f1f4642042fdf0ff569b9c2557f75157e0f4bda346260785"
+  },
+  "generated_at": "2026-12-02T16:03:01Z"
+}
